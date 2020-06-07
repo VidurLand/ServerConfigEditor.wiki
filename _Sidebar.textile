@@ -1,1 +1,1 @@
-* Горячие клавиши
+"HotKey":https://github.com/VidurLand/ServerConfigEditor/wiki/Hotkeys
